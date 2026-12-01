@@ -2,12 +2,18 @@
 
 ## Legal Q&A board
 
+A simple timed exercise for personal development. The goal was to create a simple Q&A board for lawyers and clients, with the following requirements:
+
+* Clients should be able to submit questions to lawyers
+* Only lawyers should be able to answer questions
+* Questions and answers should be formatted in a clear and concise manner
+
 ### Setup
 
 Requirements:
 
 * Ruby 3.4
-* Rails 8.1.3
+* Rails 8.1
 * PostgreSQL 18
 
 To install, clone the repo then run:
@@ -16,7 +22,6 @@ To install, clone the repo then run:
 gem install bundler
 bundle install
 bin/rails db:prepare
-bin/rails db:seed
 bin/rails server
 ```
 
@@ -31,7 +36,7 @@ bundle exec rspec spec
 
 Development was roughly 75% manual and 25% AI-assisted via IDE code completion.
 
-### Stretch goals accomplished
+### Further goals accomplished
 
 * Applied simple formatting to questions and answers
 * Allowed questions to be deleted (own idea)
